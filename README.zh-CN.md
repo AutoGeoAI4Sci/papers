@@ -255,6 +255,11 @@
     [[论文]](https://arxiv.org/abs/2605.27957) [[code]](https://github.com/TamuChen18/DisasterBench_Open)<br>
     *关键词：* Agent Benchmark, Tool-Use Planning, Typed Tool Interfaces, Parameter Binding, First-Point-of-Failure, Multi-Tool Orchestration, Disaster Response
 
+11. **[2026 arXiv] Harness²: Recursive Agent Harnessing for an Open World**<br>
+    Ruiyao Xu, Yanfei Chen, Zhongying CuiZhu, Bhavana Dalvi Mishra, Yifei Ming, Han Yu, Rujun Han, Chen-Yu Lee, Tomas Pfister<br>
+    [[论文]](https://arxiv.org/abs/2610.14224) [[code]](https://github.com/google-research/harness2) [[project]](https://harness2.github.io)<br>
+    *关键词：* Agent Harness, Recursive Self-Improvement, Harness Engineering, Verifier-Free Optimization, Propose–Probe–Compose, Continual Improvement, Open-World Agents
+
 ## 跨视角图像生成与世界—地面配准
 
 1. **[2024 arXiv] Leveraging BEV Paradigm for Ground-to-Aerial Image Synthesis**  
@@ -454,6 +459,11 @@
    Chih-Shen Cheng, Amir Behzadan, Arash Noshadravan  
    [[论文]](https://doi.org/10.1016/j.ijdrr.2024.104785)  
    *关键词：* Post-Hurricane Debris Estimation, Uncertainty-Aware AI, Crowdsourcing, FEMA Damage Rating, Aerial Imagery, Building Damage Classification, Hurricane Laura
+
+15. **[2026 arXiv] Naming places makes AI models fabricate disaster damage**<br>
+    Hongruixuan Chen, Pengyu Dai, Haolin Wang, Li Mi, Yafei Ou, Olivier Dietrich, Jian Song, Dong-Dong Wu, Yuzeng Chen, Xuanchao Fu, Junjue Wang, Hao Li, Junshi Xia, Takashi Ishida, Valentin Hofmann, Jocelyn Chanussot, Zhe Zhu, Masashi Sugiyama, Konrad Schindler, Naoto Yokoya<br>
+    [[论文]](https://arxiv.org/abs/2611.38014) [[code]](https://github.com/ChenHongruixuan) [[data]](https://huggingface.co/Kullervo)<br>
+    *关键词：* Multimodal LLMs, Disaster Damage Assessment, Location Cue Bias, Hallucination, Satellite Imagery, Knowledge-Driven Bias, Humanitarian Response, AI Safety
 
 ## 论文资讯与阅读来源
 

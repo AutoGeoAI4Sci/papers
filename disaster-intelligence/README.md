@@ -22,6 +22,18 @@ This directory curates papers on AI-enabled disaster assessment, response, and r
 - **Why it matters here:** Directly relevant to debris-volume estimation pipelines; demonstrates how crowdsourced verification can shrink model uncertainty by up to ~40%, a template for uncertainty-aware post-disaster assessment.
 - **Limitations or open question:** Single-event case study; transferability across hurricanes and regions, and integration with conformal or calibrated uncertainty, remain open.
 
+### Naming places makes AI models fabricate disaster damage (2026)
+
+- **Authors:** Hongruixuan Chen, Pengyu Dai, Haolin Wang, Li Mi, Yafei Ou, Olivier Dietrich, Jian Song, Dong-Dong Wu, Yuzeng Chen, Xuanchao Fu, Junjue Wang, Hao Li, Junshi Xia, Takashi Ishida, Valentin Hofmann, Jocelyn Chanussot, Zhe Zhu, Masashi Sugiyama, Konrad Schindler, Naoto Yokoya
+- **Venue:** arXiv preprint, arXiv:2611.38014 [cs.CV] (RIKEN AIP, University of Tokyo, ETH Zürich, et al.)
+- **Paper:** [https://arxiv.org/abs/2611.38014](https://arxiv.org/abs/2611.38014)
+- **Code / Data / Project:** [github.com/ChenHongruixuan](https://github.com/ChenHongruixuan) · [huggingface.co/Kullervo](https://huggingface.co/Kullervo)
+- **Access note:** Open access on arXiv, but no redistribution licence is stated, so this entry links to arXiv instead of bundling the PDF. / arXiv 开放获取，但未声明可转载许可，故仅提供 arXiv 链接，不附 PDF。
+- **Core contribution:** Across 27 multimodal LLMs, merely naming the place shown in a satellite image changes damage reports: disaster-linked place names raise false alarms fivefold over unassociated control places (and real-damage detection by 18 pp). The bias triples with bi-temporal input, grows when the event date is given, scales with the model's disaster knowledge, shifts answers rather than image representations, and survives common safeguards.
+- **Why it matters here:** A direct reliability warning for MLLM-based damage assessment: location context that responders routinely supply can fabricate damage and divert aid towards places with prominent disaster histories. It motivates cue-controlled evaluation and governance layers in disaster-response agents.
+- **Limitations or open question:** Effects are measured on curated satellite benchmarks and simulated response decisions; mitigation that removes the bias without under-reporting or abstention remains open.
+
+
 ## Entry Template / 条目模板
 
 ```markdown
